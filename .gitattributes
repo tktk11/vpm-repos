@@ -1,0 +1,3 @@
+# zip のハッシュが変わらないように、改行を変換しない
+* text=auto eol=lf
+*.zip binary
