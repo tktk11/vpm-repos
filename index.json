@@ -39,6 +39,23 @@
           "url": "https://raw.githubusercontent.com/tktk11/vpm-repos/main/packages/com.tktk.modpbr-0.1.1.zip",
           "repo": "https://raw.githubusercontent.com/tktk11/vpm-repos/main/index.json",
           "zipSHA256": "34437c59f4ec2b3c86f7997cd606a68dfdcd49afaab0a99922e55a0d90296089"
+        },
+        "0.1.2": {
+          "name": "com.tktk.modpbr",
+          "version": "0.1.2",
+          "displayName": "modPBR",
+          "description": "OpenPBR に準拠した VRChat 向けサーフェイスシェーダー。機能は Shader Core のモジュールとして付け外しする。",
+          "unity": "2022.3",
+          "license": "Zlib",
+          "author": {
+            "name": "tktk11"
+          },
+          "vpmDependencies": {
+            "jp.lilxyzw.shadercore": "^0.3.0"
+          },
+          "url": "https://raw.githubusercontent.com/tktk11/vpm-repos/main/packages/com.tktk.modpbr-0.1.2.zip",
+          "repo": "https://raw.githubusercontent.com/tktk11/vpm-repos/main/index.json",
+          "zipSHA256": "fc8ec5bc3b9cf25c8d7e9289b24678968217377a1126d3f1915091f1e3872c84"
         }
       }
     }
