@@ -58,6 +58,24 @@
           "zipSHA256": "fc8ec5bc3b9cf25c8d7e9289b24678968217377a1126d3f1915091f1e3872c84"
         }
       }
+    },
+    "jp.lilxyzw.shadercore": {
+      "versions": {
+        "0.3.0": {
+          "name": "jp.lilxyzw.shadercore",
+          "version": "0.3.0",
+          "displayName": "Shader Core",
+          "description": "",
+          "unity": "2022.3",
+          "hideInEditor": false,
+          "url": "https://github.com/lilxyzw/Shader-Core/releases/download/0.3.0/jp.lilxyzw.shadercore-0.3.0.zip?",
+          "repo": "https://lilxyzw.github.io/vpm-repos/vpm.json",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.0.0"
+          },
+          "zipSHA256": "5fb149379441031e172128933a23a8e5acb066c76e9d942aa91ed13ad93c70b5"
+        }
+      }
     }
   }
 }
